@@ -23,7 +23,7 @@
         {"key":"mtzy","name":"茅台资源","type":1,"api":"https://mtzy5.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},
         {"key":"lovedan","name":"艾旦资源站","type":1,"api":"https://lovedan.net/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},
         {"key":"ikunzyapi","name":"爱坤资源","type":1,"api":"https://ikunzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},
-        {"key":"sdzy","name":"闪电资源","type":1,"api":"https://sdzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},
+        {"key":"sdzy","name":"闪电资源","type":1,"api":"https://sdzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1}
     ],
     "parses": [],
     "lives": []
